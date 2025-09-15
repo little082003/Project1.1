@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Project</string>
+
+
+    <!-- Authentication -->
+<string name="login_title">Login</string>
+<string name="signup_title">Sign Up</string>
+<string name="hint_email">Email</string>
+<string name="hint_password">Password</string>
+<string name="hint_username">Username</string>
+<string name="login_button">Login</string>
+<string name="go_to_signup">Go to Sign Up</string>
+<string name="signup_button">Sign Up</string>
+<string name="signup_fill_all_fields">Please fill in every field.</string>
+<string name="signup_success">Sign up successful! Please log in.</string>
+<string name="signup_email_exists">This email address already exists.</string>
+<string name="login_invalid">Invalid email or password</string>
+<string name="login_welcome">Welcome %1$s</string>
+
+    <!-- Main screen & database -->
+<string name="welcome_default">Welcome!</string>
+<string name="welcome_user">Welcome, %1$s!</string>
+<string name="delete_instructions">Long-press a user to remove them from the database.</string>
+<string name="empty_user_state">There are no registered users yet.</string>
+<string name="logout">Log out</string>
+<string name="delete_user_title">Delete user</string>
+<string name="delete_user_message">Do you want to delete %1$s?</string>
+<string name="delete">Delete</string>
+<string name="user_deleted">User removed.</string>
+<string name="cannot_delete_logged_user">You cannot delete the account that is currently logged in.</string>
+<string name="user_item_self">%1$s (you)</string>
+<string name="user_email_missing">Cannot delete this user because the email is missing.</string>
+    </resources>
