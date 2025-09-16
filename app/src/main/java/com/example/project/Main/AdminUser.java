@@ -1,19 +1,14 @@
 package com.example.project.Main;
 
 import android.app.AlertDialog;
-import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import androidx.activity.EdgeToEdge;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
@@ -24,7 +19,7 @@ import com.example.project.database.AppDatabase;
 
 import java.util.List;
 
-public class MainScreen extends AppCompatActivity {
+public class AdminUser extends AppCompatActivity {
 
     private AppDatabase db;
     private UserAdapter adapter;
@@ -39,7 +34,7 @@ public class MainScreen extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main_screen);
+        setContentView(R.layout.admin_user);
 
         //txtWelcome = findViewById(R.id.txtWelcome);
 //        btnLogout = findViewById(R.id.btnLogout);

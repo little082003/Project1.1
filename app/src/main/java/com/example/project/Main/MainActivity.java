@@ -48,7 +48,7 @@ public class MainActivity extends AppCompatActivity {
                 Toast.makeText(this, "Welcome " + user.username, Toast.LENGTH_SHORT).show();
                 Toast.makeText(this, getString(R.string.login_welcome, user.username), Toast.LENGTH_SHORT).show();
 
-                Intent intent = new Intent(this, MainScreen.class);
+                Intent intent = new Intent(this, AdminUser.class);
                 intent.putExtra("username", user.username); // ส่งชื่อไป Dashboard
                 intent.putExtra("email", user.email);
                 startActivity(intent);

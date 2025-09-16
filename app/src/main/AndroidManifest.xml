@@ -16,7 +16,7 @@
             android:name=".Main.Signup"
             android:exported="false" />
         <activity
-            android:name=".Main.MainScreen"
+            android:name=".Main.AdminUser"
             android:exported="false" />
         <activity
             android:name=".Main.MainActivity"
